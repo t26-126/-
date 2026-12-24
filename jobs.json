@@ -1,5 +1,57 @@
 [
   {
+    "id": 255,
+    "company": "نادي الطائي السعودي",
+    "title": "أخصائي تسويق",
+    "city": "حائل",
+    "qualification": "حسب إعلان الجهة",
+    "qualificationLevel": "أخرى",
+    "experience": "حسب إعلان الجهة",
+    "workType": "دوام كامل",
+    "deadline": "غير محدد",
+    "applyUrl": "https://forms.gle/5VjNpEF3Xc4Y4fVb8",
+    "description": "نادي الطائي السعودي يعلن وظيفة أخصائي تسويق في حائل. التقديم عبر الرابط الرسمي في إعلان النادي. المصدر: https://x.com/tai1381/status/2136133436859613606"
+  },
+  {
+    "id": 254,
+    "company": "نادي الطائي السعودي",
+    "title": "مدير مالي",
+    "city": "حائل",
+    "qualification": "حسب إعلان الجهة",
+    "qualificationLevel": "أخرى",
+    "experience": "حسب إعلان الجهة",
+    "workType": "دوام كامل",
+    "deadline": "غير محدد",
+    "applyUrl": "https://forms.gle/5VjNpEF3Xc4Y4fVb8",
+    "description": "نادي الطائي السعودي يعلن وظيفة مدير مالي في حائل. التقديم عبر الرابط الرسمي في إعلان النادي. المصدر: https://x.com/tai1381/status/2136133276733739209"
+  },
+  {
+    "id": 253,
+    "company": "نادي الطائي السعودي",
+    "title": "أخصائي قانوني",
+    "city": "حائل",
+    "qualification": "حسب إعلان الجهة",
+    "qualificationLevel": "أخرى",
+    "experience": "حسب إعلان الجهة",
+    "workType": "دوام كامل",
+    "deadline": "غير محدد",
+    "applyUrl": "https://forms.gle/5VjNpEF3Xc4Y4fVb8",
+    "description": "نادي الطائي السعودي يعلن وظيفة أخصائي قانوني في حائل. التقديم عبر الرابط الرسمي في إعلان النادي. المصدر: https://x.com/tai1381/status/2136132922457702556"
+  },
+  {
+    "id": 252,
+    "company": "نادي الطائي السعودي",
+    "title": "مدير المراجعة الداخلية",
+    "city": "حائل",
+    "qualification": "حسب إعلان الجهة",
+    "qualificationLevel": "أخرى",
+    "experience": "حسب إعلان الجهة",
+    "workType": "دوام كامل",
+    "deadline": "غير محدد",
+    "applyUrl": "https://forms.gle/5VjNpEF3Xc4Y4fVb8",
+    "description": "نادي الطائي السعودي يعلن وظيفة مدير المراجعة الداخلية في حائل. التقديم عبر الرابط الرسمي في إعلان النادي. المصدر: https://x.com/tai1381/status/2136132569444016285"
+  },
+  {
     "id": 251,
     "company": "مستشفى علي بن علي",
     "title": "طبيب أسنان عام",
